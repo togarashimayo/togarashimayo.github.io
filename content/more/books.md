@@ -22,12 +22,14 @@ A (mostly) up-to-date of books that I've read, are currently reading, or want to
 * *Persepolis* (original French version) by Marjane Satrapi
 
 ## Currently 
-* *Bake Club* by Christina Tosi
 * *Die Tribute von Panem: Der Tag bricht an* (*The Hunger Games: Sunrise on the Reaping*'s German translation) by Suzanne Collins
 
 ## Already read
 
 ### 2026
+* *The Top Five Regrets of the Dying - A Life Transformed by the Dearly Departing* by Bronnie Ware
+* *How to Let Things Go* by Shunmyo Masuno
+* *Bake Club* by Christina Tosi
 * *Wartime Kitchen: Food and Eating in Singapore 1942 – 1950* by Wong Hong Suen
 * *The Testaments* by Margaret Atwood
 * *Stiff: The Curious Lives of Human Cadavers* by Mary Roach

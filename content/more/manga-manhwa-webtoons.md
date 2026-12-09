@@ -41,8 +41,7 @@ Kudos to:
 ## Currently reading
 
 ### Manga
-* *Witch Hat Atelier* (Volume 6) by Kamome Shirahama
-* *Frieren* (Volume 13) by Kanehito Yamada
+None right now
 
 ### Manhwa
 None right now
@@ -60,12 +59,13 @@ None right now
 ## 2026
 
 ### Manga
+* *Witch Hat Atelier* (Volume 1-7) by Kamome Shirahama
+* *Komi Can't Communicate* (Volume 5-13) by Tomohito Oda
+* *Frieren* (Volume 13) by Kanehito Yamada
 * *Billy Bat* (Volume 1) by Naoki Urasawa
 * *Daemons of the Shadow Realm* (Volume 1-4) by Hiromu Arakawa
 * *My Brain is Different* by Monzusu
 * *Spy x Family* (Volume 6-15) by Tatsuya Endo
-* *Komi Can't Communicate* (Volume 5-12) by Tomohito Oda
-* *Witch Hat Atelier* (Volume 1-5) by Kamome Shirahama
 * *Asadora!* (Volume 1-9) by Naoki Urasawa
 * *Food Wars* (Volume 7-12) by Yuto Tsukuda
 * *Mujirushi: The Sign of Dreams* by Naoki Urasawa
