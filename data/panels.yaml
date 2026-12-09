@@ -146,6 +146,12 @@ panels:
   - 'SFU Summer Festival 2025'
   - 'Fan Expo Vancouver 2026'
   - 'Tsukino-Con 2026'
+- title: "How to plan your first trip to Japan"
+  rating: 13+
+  short_description: "Heard everyone, their dog, and their mom brag about their recent Japan trip (...and the corresponding hauls) or their upcoming plans? Want to join in the fun without the social media hype getting in the way? Make your Japan dreams a reality with guidance from Mich Chan, as she gives you practical and real-world advice to cut through the influencer noise. Learn more about the logistics that goes into a Japan trip such as flights, accommodation, food, and itinerary planning. Understand the etiquette when in public and how to stay safe in the country. And as we're at an anime convention, get ideas for possible anime (let alone nerdy) activities from \"(Japanese) Anime 88 Spots\" site visits to Zelda exhibits at the Nintendo Museum."
+  isActive: true
+  conventions:
+  - 'Akimatsuri 2026'
 
 retired_panels:
 - title: Fans in the Professional Workplace
